@@ -1,0 +1,48 @@
+@options
+@packages
+--class-path
+'C:/Users/Jessi/app/target/classes;C:/Users/Jessi/app/target/test-classes;C:/Users/Jessi/.m2/repository/junit/junit/4.11/junit-4.11.jar;C:/Users/Jessi/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'21'
+-sourcepath
+'C:/Users/Jessi/app/src/test/java'
+-author
+-bottom
+'Copyright &#169; 1980. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Jessi/app/target/site/testapidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'app 1.0-SNAPSHOT Test API'
+-notimestamp
+-use
+-version
+-windowtitle
+'app 1.0-SNAPSHOT Test API'
+uk.ac.soton.comp1206
+C:\Users\Jessi\app\src\test\java = 1776933648820
+C:\Users\Jessi\app\target\site\testapidocs\allclasses-index.html = 1776937285440
+C:\Users\Jessi\app\target\site\testapidocs\allpackages-index.html = 1776937285442
+C:\Users\Jessi\app\target\site\testapidocs\copy.svg = 1776937285470
+C:\Users\Jessi\app\target\site\testapidocs\element-list = 1776937285395
+C:\Users\Jessi\app\target\site\testapidocs\help-doc.html = 1776937285464
+C:\Users\Jessi\app\target\site\testapidocs\index-all.html = 1776937285455
+C:\Users\Jessi\app\target\site\testapidocs\index.html = 1776937285459
+C:\Users\Jessi\app\target\site\testapidocs\link.svg = 1776937285471
+C:\Users\Jessi\app\target\site\testapidocs\member-search-index.js = 1776937285447
+C:\Users\Jessi\app\target\site\testapidocs\module-search-index.js = 1776937285444
+C:\Users\Jessi\app\target\site\testapidocs\overview-tree.html = 1776937285423
+C:\Users\Jessi\app\target\site\testapidocs\package-search-index.js = 1776937285444
+C:\Users\Jessi\app\target\site\testapidocs\script.js = 1776937285469
+C:\Users\Jessi\app\target\site\testapidocs\search-page.js = 1776937285476
+C:\Users\Jessi\app\target\site\testapidocs\search.html = 1776937285458
+C:\Users\Jessi\app\target\site\testapidocs\search.js = 1776937285475
+C:\Users\Jessi\app\target\site\testapidocs\stylesheet.css = 1776937285468
+C:\Users\Jessi\app\target\site\testapidocs\tag-search-index.js = 1776937285448
+C:\Users\Jessi\app\target\site\testapidocs\type-search-index.js = 1776937285446
